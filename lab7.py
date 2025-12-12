@@ -48,17 +48,17 @@ if __name__ == "__main__":
         [0, 15, 4, 9, -14]
     ]
 
-    print_matrix(A, "Початкова матриця:")
+    print_matrix(A, "Наша матриця:")
 
     sort_rows_manual(A) 
-    print_matrix(A, "Матриця після ручного сортування (рекурсія, L2):")
+    print_matrix(A, "Наша посортована матриця:")
 
     fi_values = get_column_minimums(A)
-    print("\nЗначення fi (мінімуми у стовпцях):")
+    print("\nЗначення fi(aij) (мінімуми у стовпцях):")
     print(fi_values)
 
     result_F = calculate_F(fi_values)
-    print(f"Результат F (добуток всіх fi): {result_F}")
+    print(f"Результат F (добуток всіх fi(aij)): {result_F}")
     print("Sort end")
     print("")
 
