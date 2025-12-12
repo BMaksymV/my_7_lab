@@ -168,7 +168,6 @@ if __name__ == "__main__":
     print("Sort end")
     print("")
 
-if __name__ == "__main__":
     print("Server start")
 
     server = ServerQueue()
